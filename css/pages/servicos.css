@@ -1,0 +1,201 @@
+/* ==========================================================================
+   PÁGINA DE SERVIÇOS (serviços.html)
+   ========================================================================== */
+
+.wb-page-intro {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(155deg, var(--wb-navy-deep) 0%, var(--wb-navy) 100%);
+  color: var(--wb-white);
+  padding: 4.5rem 0 5rem;
+  text-align: center;
+}
+
+.wb-page-intro-glow {
+  position: absolute;
+  top: -40%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 680px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(242, 140, 40, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.wb-page-intro-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.wb-page-intro-kicker {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--wb-orange);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.75rem;
+}
+
+.wb-page-intro h1 {
+  color: var(--wb-white);
+  margin-bottom: 1rem;
+}
+
+.wb-page-intro p {
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  max-width: 58ch;
+  margin-inline: auto;
+  margin-bottom: 0;
+}
+
+html.wb-anim-ready .wb-page-intro-kicker {
+  animation: wbIntroRise 450ms var(--wb-ease-out) 300ms both;
+}
+
+html.wb-anim-ready .wb-page-intro h1 {
+  animation: wbIntroRise 560ms var(--wb-ease-out) 390ms both;
+}
+
+html.wb-anim-ready .wb-page-intro p {
+  animation: wbIntroRise 560ms var(--wb-ease-out) 500ms both;
+}
+
+@keyframes wbIntroRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Grade do Catálogo: 4 col desktop >=1200px, 2 col tablet, 1 col mobile */
+.wb-catalog-section {
+  background-color: var(--wb-bg-light);
+  padding: 4.5rem 0 5.5rem;
+}
+
+.wb-catalog-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .wb-catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .wb-catalog-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+.wb-catalog-card {
+  background-color: var(--wb-white);
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-md);
+  box-shadow: var(--wb-shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition:
+    transform 240ms var(--wb-ease-out),
+    box-shadow 240ms var(--wb-ease-out),
+    border-color 240ms var(--wb-ease-out);
+}
+
+.wb-catalog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--wb-shadow-md);
+  border-color: #CBD5E1;
+}
+
+.wb-catalog-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background-color: var(--wb-white);
+  border-bottom: 1px solid var(--wb-border);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.wb-catalog-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 280ms var(--wb-ease-out);
+}
+
+.wb-catalog-card:hover .wb-catalog-media img {
+  transform: scale(1.03);
+}
+
+.wb-catalog-badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--wb-radius-sm);
+  background-color: var(--wb-bg-light);
+  border: 1px solid var(--wb-border);
+  color: var(--wb-navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9375rem;
+  transition:
+    background-color 200ms var(--wb-ease-micro),
+    color 200ms var(--wb-ease-micro),
+    border-color 200ms var(--wb-ease-micro);
+}
+
+.wb-catalog-card:hover .wb-catalog-badge {
+  background-color: var(--wb-orange);
+  border-color: var(--wb-orange);
+  color: var(--wb-white);
+}
+
+.wb-catalog-body {
+  padding: 1.375rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.wb-catalog-body h2,
+.wb-catalog-body h3 {
+  font-size: 1.1875rem;
+  font-weight: 700;
+  color: var(--wb-navy-deep);
+  margin-bottom: 0.625rem;
+  transition: color 200ms var(--wb-ease-micro);
+}
+
+.wb-catalog-card:hover .wb-catalog-body h3 {
+  color: var(--wb-navy-mid);
+}
+
+.wb-catalog-body p {
+  color: var(--wb-text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  margin-bottom: 1.375rem;
+  flex-grow: 1;
+}

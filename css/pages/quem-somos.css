@@ -1,0 +1,389 @@
+/* ==========================================================================
+   PÁGINA QUEM SOMOS (quem-somos.html) — COMPOSIÇÃO EDITORIAL
+   ========================================================================== */
+
+.wb-about-intro {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(155deg, var(--wb-navy-deep) 0%, var(--wb-navy) 100%);
+  color: var(--wb-white);
+  padding: 5rem 0 5.5rem;
+  text-align: center;
+}
+
+.wb-about-intro-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.wb-about-intro-kicker {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--wb-orange);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.75rem;
+}
+
+.wb-about-intro h1 {
+  color: var(--wb-white);
+  margin-bottom: 1.125rem;
+}
+
+.wb-about-intro p {
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 1.125rem;
+  line-height: 1.7;
+  max-width: 58ch;
+  margin-inline: auto;
+  margin-bottom: 0;
+}
+
+html.wb-anim-ready .wb-about-intro-kicker {
+  animation: wbAboutRise 450ms var(--wb-ease-out) 300ms both;
+}
+
+html.wb-anim-ready .wb-about-intro h1 {
+  animation: wbAboutRise 560ms var(--wb-ease-out) 390ms both;
+}
+
+html.wb-anim-ready .wb-about-intro p {
+  animation: wbAboutRise 560ms var(--wb-ease-out) 500ms both;
+}
+
+@keyframes wbAboutRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Apresentação Institucional (Composição Assimétrica Equilibrada) */
+.wb-presentation-section {
+  background-color: var(--wb-white);
+  border-bottom: 1px solid var(--wb-border);
+  padding: 5.5rem 0;
+}
+
+.wb-presentation-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .wb-presentation-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 4rem;
+  }
+}
+
+.wb-presentation-kicker {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--wb-orange);
+  margin-bottom: 0.625rem;
+}
+
+.wb-presentation-content h2 {
+  color: var(--wb-navy-deep);
+  margin-bottom: 1rem;
+}
+
+.wb-presentation-lead {
+  font-size: 1.1875rem;
+  font-weight: 700;
+  color: var(--wb-navy-mid);
+  margin-bottom: 1.25rem;
+}
+
+.wb-presentation-content p {
+  color: var(--wb-text-muted);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  max-width: 58ch;
+  margin-bottom: 0;
+}
+
+.wb-presentation-media {
+  background-color: var(--wb-bg-light);
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-lg);
+  padding: 2rem;
+  box-shadow: var(--wb-shadow-sm);
+}
+
+.wb-presentation-media img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  display: block;
+}
+
+/* Nossa História (Editorial + Linha Visual de Apoio) */
+.wb-story-section {
+  background-color: var(--wb-bg-light);
+  padding: 5.5rem 0;
+}
+
+.wb-story-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .wb-story-grid {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 4rem;
+  }
+}
+
+.wb-story-media {
+  background-color: var(--wb-white);
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--wb-shadow-sm);
+}
+
+.wb-story-media img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  display: block;
+}
+
+.wb-story-content h2 {
+  color: var(--wb-navy-deep);
+  margin-bottom: 0.75rem;
+}
+
+.wb-story-line {
+  width: 56px;
+  height: 3px;
+  background-color: var(--wb-orange);
+  border-radius: 2px;
+  margin-bottom: 2rem;
+}
+
+.wb-story-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.wb-story-blocks::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.375rem;
+  bottom: 0.375rem;
+  width: 2px;
+  background-color: var(--wb-border);
+}
+
+.wb-story-block {
+  position: relative;
+  max-width: 60ch;
+}
+
+.wb-story-block::before {
+  content: '';
+  position: absolute;
+  left: -1.6875rem;
+  top: 0.5625rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--wb-orange);
+}
+
+.wb-story-block p {
+  color: var(--wb-text-muted);
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+.wb-story-block strong {
+  color: var(--wb-navy-deep);
+}
+
+/* Faixa #parallax Refinada (Discreta no Desktop, Estática no Mobile) */
+.wb-parallax-band {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--wb-navy-deep);
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 992px) {
+  .wb-parallax-band {
+    min-height: 320px;
+  }
+}
+
+#parallax {
+  position: absolute;
+  inset: -32px 0;
+  background-image: url('../../imagens/quem-somos/Stock.png');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.14;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.wb-parallax-overlay {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  max-width: 680px;
+}
+
+.wb-parallax-overlay p {
+  color: var(--wb-white);
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.45;
+  margin-bottom: 0.75rem;
+}
+
+.wb-parallax-overlay span {
+  color: var(--wb-orange);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+/* Diferenciais Institucionais */
+.wb-about-features {
+  background-color: var(--wb-white);
+  padding: 5.5rem 0;
+}
+
+.wb-about-features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .wb-about-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .wb-about-features-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.wb-about-feature-card {
+  background-color: var(--wb-bg-light);
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-md);
+  padding: 2rem 1.5rem;
+  height: 100%;
+  transition:
+    transform 220ms var(--wb-ease-out),
+    box-shadow 220ms var(--wb-ease-out),
+    background-color 220ms var(--wb-ease-out);
+}
+
+.wb-about-feature-card:hover {
+  background-color: var(--wb-white);
+  box-shadow: var(--wb-shadow-md);
+  transform: translateY(-3px);
+}
+
+.wb-about-feature-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--wb-radius-sm);
+  background-color: var(--wb-navy);
+  color: var(--wb-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  margin-bottom: 1.25rem;
+  transition: background-color 200ms var(--wb-ease-micro), transform 200ms var(--wb-ease-micro);
+}
+
+.wb-about-feature-card:hover .wb-about-feature-icon {
+  background-color: var(--wb-orange);
+  transform: translateY(-2px);
+}
+
+.wb-about-feature-card h3 {
+  color: var(--wb-navy-deep);
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+}
+
+.wb-about-feature-card p {
+  color: var(--wb-text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  margin-bottom: 0;
+}
+
+/* Indicadores Numéricos (Preservando valores reais) */
+.wb-stats-section {
+  background-color: var(--wb-navy);
+  color: var(--wb-white);
+  padding: 4.5rem 0;
+}
+
+.wb-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem 1.5rem;
+}
+
+@media (min-width: 992px) {
+  .wb-stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+}
+
+.wb-stat-item {
+  text-align: center;
+  padding: 1rem;
+}
+
+.wb-stat-number {
+  display: block;
+  font-size: clamp(2.125rem, 3.5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--wb-orange);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.5rem;
+}
+
+.wb-stat-label {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.86);
+}

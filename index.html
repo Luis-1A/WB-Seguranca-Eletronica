@@ -4,872 +4,614 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>WB Segurança Eletrônica | Brasília-DF</title>
-  
-  <!-- Bootstrap 5.3 -->
+  <meta name="description" content="Instalação profissional de câmeras de segurança, alarmes, cerca elétrica e sistemas de monitoramento em Brasília-DF. Orçamento gratuito pelo WhatsApp (61) 99319-1969.">
+
+  <script>document.documentElement.classList.add('wb-anim-ready');</script>
+
+  <!-- Tipografia Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Grid & Font Awesome -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
-  <style>
-    :root {
-      --primary: #1a237e;
-      --secondary: #ff6f00;
-      --dark: #0d1642;
-      --light: #f8f9fa;
-    }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      line-height: 1.6;
-      color: #333;
-    }
-
-    /* HEADER - LOGO CORRIGIDA */
-    .navbar-custom {
-      background: linear-gradient(135deg, var(--primary) 0%, var(--dark) 100%);
-      padding: 0.8rem 0;
-      box-shadow: 0 2px 15px rgba(0,0,0,0.2);
-    }
-
-    .navbar-brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-    }
-
-    /* Container da logo com fundo branco para destacar */
-    .logo-container {
-      background: white;
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-      flex-shrink: 0;
-    }
-
-    .logo-container img {
-      width: 85%;
-      height: 85%;
-      object-fit: contain;
-    }
-
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.2;
-    }
-
-    .brand-title {
-      color: white;
-      font-weight: 800;
-      font-size: 1.3rem;
-      letter-spacing: -0.5px;
-    }
-
-    .brand-subtitle {
-      color: rgba(255,255,255,0.8);
-      font-size: 0.75rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-
-    .nav-link {
-      color: rgba(255,255,255,0.9) !important;
-      font-weight: 600;
-      padding: 0.5rem 1rem !important;
-      transition: all 0.3s;
-      border-radius: 8px;
-    }
-
-    .nav-link:hover {
-      background: rgba(255,255,255,0.1);
-      color: white !important;
-    }
-
-    .btn-whatsapp-nav {
-      background: #25d366;
-      color: white !important;
-      padding: 0.6rem 1.2rem !important;
-      border-radius: 25px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      border: 2px solid #25d366;
-      transition: all 0.3s;
-    }
-
-    .btn-whatsapp-nav:hover {
-      background: transparent;
-      color: #25d366 !important;
-      transform: scale(1.05);
-    }
-
-    /* HERO */
-    .hero {
-      background: linear-gradient(135deg, var(--primary) 0%, var(--dark) 100%);
-      color: white;
-      padding: 3rem 0;
-      position: relative;
-    }
-
-    .hero h1 {
-      font-size: 1.8rem;
-      font-weight: 800;
-      margin-bottom: 1rem;
-      line-height: 1.3;
-    }
-
-    .hero p {
-      font-size: 1.1rem;
-      opacity: 0.95;
-      margin-bottom: 1.5rem;
-    }
-
-    .btn-hero {
-      background: var(--secondary);
-      color: white;
-      padding: 1rem 2rem;
-      border-radius: 50px;
-      text-decoration: none;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.1rem;
-      border: 3px solid var(--secondary);
-      transition: all 0.3s;
-      box-shadow: 0 5px 15px rgba(255,111,0,0.3);
-    }
-
-    .btn-hero:hover {
-      background: transparent;
-      color: white;
-      transform: translateY(-2px);
-    }
-
-    .hero-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-      margin-top: 2rem;
-    }
-
-    .hero-badge {
-      background: rgba(255,255,255,0.15);
-      padding: 0.6rem 1rem;
-      border-radius: 25px;
-      font-size: 0.9rem;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255,255,255,0.2);
-    }
-
-    /* CAROUSEL */
-    .carousel-section {
-      padding: 2rem 0;
-      background: var(--light);
-    }
-
-    .carousel-item img {
-      height: 220px;
-      object-fit: cover;
-      border-radius: 15px;
-    }
-
-    /* SERVIÇOS */
-    .servicos {
-      padding: 3rem 0;
-    }
-
-    .section-title {
-      text-align: center;
-      margin-bottom: 2.5rem;
-    }
-
-    .section-title h2 {
-      color: var(--primary);
-      font-weight: 800;
-      font-size: 1.8rem;
-      position: relative;
-      display: inline-block;
-      padding-bottom: 15px;
-    }
-
-    .section-title h2::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 60px;
-      height: 4px;
-      background: var(--secondary);
-      border-radius: 2px;
-    }
-
-    .card-servico {
-      background: white;
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-      transition: all 0.3s;
-      height: 100%;
-      border: 1px solid #eee;
-    }
-
-    .card-servico:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
-    }
-
-    .card-img-wrapper {
-      height: 200px;
-      background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      position: relative;
-    }
-
-    .card-img-wrapper img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.3s;
-    }
-
-    .card-servico:hover .card-img-wrapper img {
-      transform: scale(1.05);
-    }
-
-    .card-body {
-      padding: 1.5rem;
-    }
-
-    .card-title {
-      color: var(--primary);
-      font-weight: 700;
-      font-size: 1.25rem;
-      margin-bottom: 0.8rem;
-    }
-
-    .card-text {
-      color: #666;
-      font-size: 0.95rem;
-      margin-bottom: 1.2rem;
-      line-height: 1.6;
-    }
-
-    .btn-saiba-mais {
-      background: var(--primary);
-      color: white;
-      padding: 0.8rem 1.5rem;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      transition: all 0.3s;
-      width: 100%;
-      justify-content: center;
-    }
-
-    .btn-saiba-mais:hover {
-      background: var(--secondary);
-      color: white;
-    }
-
-    /* DIFERENCIAIS */
-    .diferenciais {
-      background: var(--light);
-      padding: 3rem 0;
-    }
-
-    .diferencial-item {
-      text-align: center;
-      padding: 1.5rem 1rem;
-    }
-
-    .diferencial-icon {
-      width: 80px;
-      height: 80px;
-      background: linear-gradient(135deg, var(--primary), var(--dark));
-      color: white;
-      border-radius: 20px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2rem;
-      margin: 0 auto 1.5rem;
-      box-shadow: 0 8px 20px rgba(26,35,126,0.3);
-    }
-
-    .diferencial-item h3 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 0.5rem;
-    }
-
-    .diferencial-item p {
-      font-size: 0.9rem;
-      color: #666;
-    }
-
-    /* CTA */
-    .cta-section {
-      background: linear-gradient(135deg, var(--primary) 0%, var(--dark) 100%);
-      color: white;
-      padding: 4rem 0;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .cta-section::before {
-      content: '';
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: radial-gradient(circle, rgba(255,111,0,0.1) 0%, transparent 70%);
-      animation: rotate 20s linear infinite;
-    }
-
-    @keyframes rotate {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-
-    .cta-content {
-      position: relative;
-      z-index: 2;
-    }
-
-    .cta-section h2 {
-      font-weight: 800;
-      margin-bottom: 1rem;
-      font-size: 1.8rem;
-    }
-
-    .btn-cta-large {
-      background: var(--secondary);
-      color: white;
-      padding: 1.2rem 3rem;
-      border-radius: 50px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1.2rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      margin-top: 1.5rem;
-      border: 3px solid var(--secondary);
-      transition: all 0.3s;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-    }
-
-    .btn-cta-large:hover {
-      background: transparent;
-      color: white;
-      transform: translateY(-3px);
-    }
-
-    /* FOOTER */
-    .footer {
-      background: var(--dark);
-      color: white;
-      padding: 4rem 0 1.5rem;
-    }
-
-    .footer h4 {
-      color: var(--secondary);
-      font-weight: 700;
-      margin-bottom: 1.5rem;
-      font-size: 1.2rem;
-    }
-
-    .footer p {
-      color: rgba(255,255,255,0.8);
-      line-height: 1.8;
-    }
-
-    .footer a {
-      color: rgba(255,255,255,0.8);
-      text-decoration: none;
-      display: block;
-      margin-bottom: 0.8rem;
-      transition: all 0.3s;
-    }
-
-    .footer a:hover {
-      color: var(--secondary);
-      padding-left: 5px;
-    }
-
-    .footer-contact {
-      list-style: none;
-      padding: 0;
-    }
-
-    .footer-contact li {
-      margin-bottom: 1rem;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      color: rgba(255,255,255,0.8);
-    }
-
-    .footer-contact i {
-      color: var(--secondary);
-      font-size: 1.2rem;
-      width: 20px;
-    }
-
-    .social-links {
-      display: flex;
-      gap: 1rem;
-      margin-top: 1.5rem;
-    }
-
-    .social-links a {
-      width: 45px;
-      height: 45px;
-      background: rgba(255,255,255,0.1);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.3rem;
-      transition: all 0.3s;
-    }
-
-    .social-links a:hover {
-      background: var(--secondary);
-      transform: translateY(-3px);
-    }
-
-    .footer-bottom {
-      border-top: 1px solid rgba(255,255,255,0.1);
-      margin-top: 3rem;
-      padding-top: 2rem;
-      text-align: center;
-      color: rgba(255,255,255,0.6);
-      font-size: 0.9rem;
-    }
-
-    /* WHATSAPP FLOAT */
-    .whatsapp-float {
-      position: fixed;
-      bottom: 25px;
-      right: 25px;
-      background: #25d366;
-      color: white;
-      width: 65px;
-      height: 65px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2.2rem;
-      box-shadow: 0 5px 25px rgba(37,211,102,0.4);
-      z-index: 9999;
-      animation: pulse 2s infinite;
-      text-decoration: none;
-    }
-
-    @keyframes pulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.7); }
-      70% { box-shadow: 0 0 0 20px rgba(37,211,102,0); }
-    }
-
-    .whatsapp-float:hover {
-      color: white;
-      transform: scale(1.1) rotate(10deg);
-    }
-
-    /* RESPONSIVIDADE */
-    
-    /* Tablets */
-    @media (min-width: 768px) {
-      .hero h1 {
-        font-size: 2.5rem;
-      }
-      
-      .carousel-item img {
-        height: 350px;
-      }
-      
-      .brand-title {
-        font-size: 1.5rem;
-      }
-    }
-
-    /* Desktop */
-    @media (min-width: 992px) {
-      .logo-container {
-        width: 60px;
-        height: 60px;
-      }
-      
-      .hero h1 {
-        font-size: 3rem;
-      }
-      
-      .hero p {
-        font-size: 1.3rem;
-      }
-      
-      .carousel-item img {
-        height: 450px;
-      }
-      
-      .card-img-wrapper {
-        height: 250px;
-      }
-      
-      .btn-saiba-mais {
-        width: auto;
-      }
-    }
-
-    /* Mobile pequeno */
-    @media (max-width: 375px) {
-      .brand-title {
-        font-size: 1.1rem;
-      }
-      
-      .hero h1 {
-        font-size: 1.5rem;
-      }
-      
-      .logo-container {
-        width: 45px;
-        height: 45px;
-      }
-    }
-  </style>
+  <!-- Design System & Página Inicial -->
+  <link rel="stylesheet" href="css/wb-design-system.css">
+  <link rel="stylesheet" href="css/pages/home.css">
 </head>
 <body>
 
-  <!-- Header -->
-  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
-    <div class="container">
-      <a class="navbar-brand" href="#">
-        <div class="logo-container">
-          <img src="imagens/header-footer/logo.png" alt="WB Segurança">
-        </div>
-        <div class="brand-text">
-          <span class="brand-title">WB Segurança</span>
-          <span class="brand-subtitle">Eletrônica</span>
-        </div>
+  <!-- Cabeçalho -->
+  <header class="wb-header">
+    <div class="wb-container wb-header-inner">
+      <a class="wb-brand" href="index.html">
+        <span class="wb-brand-logo">
+          <img src="imagens/header-footer/logo.png" alt="Logotipo WB Segurança Eletrônica" referrerpolicy="no-referrer">
+        </span>
+        <span class="wb-brand-name">WB Segurança</span>
       </a>
-      
-      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
-      </button>
-      
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto align-items-center">
-          <li class="nav-item">
-            <a class="nav-link" href="#servicos">Serviços</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#diferenciais">Diferenciais</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#contato">Contato</a>
-          </li>
-          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
-            <a class="btn btn-whatsapp-nav" href="https://wa.me/5561993191969" target="_blank">
-              <i class="fab fa-whatsapp me-2"></i>
-              <span class="d-none d-lg-inline">Orçamento</span>
-              <span class="d-inline d-lg-none">WhatsApp</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container">
-      <div class="row align-items-center">
-        <div class="col-lg-6">
-          <h1>Proteção Completa para sua Família e Empresa</h1>
-          <p>Instalação profissional de câmeras de segurança, alarmes e sistemas de monitoramento em Brasília-DF.</p>
-          <a href="https://wa.me/5561993191969" class="btn-hero" target="_blank">
-            <i class="fab fa-whatsapp"></i>
-            Solicitar Orçamento Grátis
-          </a>
-          
-          <div class="hero-badges">
-            <div class="hero-badge">
-              <i class="fas fa-shield-alt"></i>
-              <span>Instalação Rápida</span>
-            </div>
-            <div class="hero-badge">
-              <i class="fas fa-headset"></i>
-              <span>Suporte 24h</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <nav class="wb-nav-desktop" aria-label="Navegação principal">
+        <a class="wb-nav-link is-active" href="index.html" aria-current="page">Home</a>
+        <a class="wb-nav-link" href="serviços.html">Serviços</a>
+        <a class="wb-nav-link" href="quem-somos.html">Empresa</a>
+        <a class="wb-nav-link" href="#contato">Contato</a>
+      </nav>
 
-  <!-- Carousel -->
-  <section class="carousel-section">
-    <div class="container">
-      <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
-        <div class="carousel-indicators">
-          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
-          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
-          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
-        </div>
-        
-        <div class="carousel-inner rounded-4 shadow">
-          <div class="carousel-item active">
-            <img src="imagens/index-main/banner.jpg" class="d-block w-100" alt="WB Segurança">
-          </div>
-          <div class="carousel-item">
-            <img src="imagens/index-main/anuncio.png" class="d-block w-100" alt="Promoções">
-          </div>
-          <div class="carousel-item">
-            <img src="imagens/index-main/black-friday.png" class="d-block w-100" alt="Black Friday">
-          </div>
-        </div>
-        
-        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
-          <span class="carousel-control-prev-icon"></span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
-          <span class="carousel-control-next-icon"></span>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Serviços -->
-  <section class="servicos" id="servicos">
-    <div class="container">
-      <div class="section-title">
-        <h2>Nossos Serviços</h2>
-      </div>
-      
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-4">
-          <div class="card-servico">
-            <div class="card-img-wrapper">
-              <img src="imagens/produtos/foto-7.png" alt="Vex 1050 HDMI">
-            </div>
-            <div class="card-body">
-              <h3 class="card-title">Vex 1050 HDMI</h3>
-              <p class="card-text">Extensor profissional de áudio e vídeo HDMI com transmissão em Full HD 1080p. Ideal para grandes distâncias.</p>
-              <a href="https://wa.me/5561993191969?text=Olá! Tenho interesse no Vex 1050 HDMI" class="btn-saiba-mais" target="_blank">
-                Solicitar Orçamento <i class="fas fa-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card-servico">
-            <div class="card-img-wrapper">
-              <img src="imagens/produtos/foto-9.png" alt="iM7 Full Color">
-            </div>
-            <div class="card-body">
-              <h3 class="card-title">iM7 Full Color</h3>
-              <p class="card-text">Câmera inteligente externa Wi-Fi com visão noturna colorida, resolução Full HD 360° e detecção de movimento.</p>
-              <a href="https://wa.me/5561993191969?text=Olá! Tenho interesse na câmera iM7 Full Color" class="btn-saiba-mais" target="_blank">
-                Solicitar Orçamento <i class="fas fa-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card-servico">
-            <div class="card-img-wrapper">
-              <img src="imagens/produtos/foto-2.png" alt="Casa Inteligente">
-            </div>
-            <div class="card-body">
-              <h3 class="card-title">Casa Inteligente</h3>
-              <p class="card-text">Automação completa com controle de iluminação, temperatura, cortinas e segurança integrada via smartphone.</p>
-              <a href="https://wa.me/5561993191969?text=Olá! Tenho interesse em Casa Inteligente" class="btn-saiba-mais" target="_blank">
-                Solicitar Orçamento <i class="fas fa-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      
-      <div class="text-center mt-5">
-        <a href="serviços.html" class="btn btn-lg px-5 py-3" style="background: var(--primary); color: white; border-radius: 50px; font-weight: 700;">
-          Ver Todos os Serviços <i class="fas fa-arrow-right ms-2"></i>
+      <div class="wb-header-actions">
+        <a class="wb-btn-header" href="https://wa.me/5561993191969" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i>
+          <span>Orçamento</span>
         </a>
+        <button
+          id="wb-menu-toggle"
+          class="wb-menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="wb-mobile-drawer"
+          aria-label="Abrir menu de navegação"
+        >
+          <span class="wb-menu-bar"></span>
+          <span class="wb-menu-bar"></span>
+          <span class="wb-menu-bar"></span>
+        </button>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- Diferenciais -->
-  <section class="diferenciais" id="diferenciais">
-    <div class="container">
-      <div class="section-title">
-        <h2>Por que Escolher a WB?</h2>
+  <!-- Menu Mobile -->
+  <div id="wb-mobile-backdrop" class="wb-mobile-backdrop" aria-hidden="true"></div>
+  <div id="wb-mobile-drawer" class="wb-mobile-drawer" aria-hidden="true">
+    <nav aria-label="Navegação mobile">
+      <ul class="wb-mobile-nav-list">
+        <li class="wb-mobile-nav-item">
+          <a class="wb-mobile-link is-active" href="index.html" aria-current="page">
+            <span>Home</span>
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li class="wb-mobile-nav-item">
+          <a class="wb-mobile-link" href="serviços.html">
+            <span>Serviços</span>
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li class="wb-mobile-nav-item">
+          <a class="wb-mobile-link" href="quem-somos.html">
+            <span>Empresa</span>
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li class="wb-mobile-nav-item">
+          <a class="wb-mobile-link" href="#contato">
+            <span>Contato</span>
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li class="wb-mobile-nav-item">
+          <a class="wb-mobile-cta" href="https://wa.me/5561993191969" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            <span>Solicitar Orçamento</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Principal -->
+    <section class="wb-hero">
+      <div class="wb-hero-ambient" aria-hidden="true">
+        <div class="wb-hero-glow"></div>
+        <div class="wb-hero-particles">
+          <span class="wb-particle"></span>
+          <span class="wb-particle wb-particle--accent"></span>
+          <span class="wb-particle"></span>
+          <span class="wb-particle"></span>
+          <span class="wb-particle wb-particle--accent"></span>
+          <span class="wb-particle"></span>
+        </div>
       </div>
-      
-      <div class="row g-4">
-        <div class="col-6 col-lg-3">
-          <div class="diferencial-item">
-            <div class="diferencial-icon">
+
+      <div class="wb-container">
+        <div class="wb-hero-grid">
+          <div class="wb-hero-content">
+            <span class="wb-hero-kicker">WB Segurança Eletrônica · Brasília-DF</span>
+            <h1 class="wb-hero-title">
+              <span class="wb-hero-title-line">Proteção Completa</span>
+              <span class="wb-hero-title-line">para sua Família</span>
+              <span class="wb-hero-title-line wb-hero-title-accent">e sua Empresa</span>
+            </h1>
+            <p class="wb-hero-subtitle">
+              Instalação profissional de câmeras de segurança, alarmes e sistemas de monitoramento em Brasília-DF.
+            </p>
+
+            <div class="wb-hero-actions">
+              <a href="https://wa.me/5561993191969" class="wb-btn-primary" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                <span>Solicitar Orçamento Grátis</span>
+              </a>
+              <a href="serviços.html" class="wb-btn-outline-light">
+                <span>Ver Serviços</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="wb-hero-meta">
+              <span>Instalação Rápida</span>
+              <span class="wb-hero-meta-sep" aria-hidden="true">·</span>
+              <span>Suporte Técnico 24h</span>
+              <span class="wb-hero-meta-sep" aria-hidden="true">·</span>
+              <span>Seg–Sáb: 8h às 18h</span>
+            </div>
+          </div>
+
+          <div class="wb-hero-media">
+            <div class="wb-hero-frame">
+              <div class="wb-hero-frame-inner">
+                <img
+                  src="imagens/produtos/foto-6.png"
+                  alt="Kit completo de câmeras de segurança e gravador DVR Intelbras instalados pela WB Segurança Eletrônica"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+              <div class="wb-hero-caption">
+                <strong>Sistemas de CFTV &amp; Monitoramento</strong>
+                <span>Residencial e Empresarial</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Serviços em Destaque -->
+    <section class="wb-services-section" id="servicos">
+      <div class="wb-container">
+        <div class="wb-section-header wb-reveal">
+          <span class="wb-section-kicker">Soluções Especializadas</span>
+          <h2 class="wb-section-title">Nossos Serviços</h2>
+          <p class="wb-section-subtitle">
+            Equipamentos de alta definição e automação inteligente com projeto e instalação sob medida.
+          </p>
+          <div class="wb-accent-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="wb-services-grid">
+          <article class="wb-service-card wb-reveal" data-delay="0">
+            <div class="wb-service-thumb">
+              <img src="imagens/produtos/foto-7.png" alt="Extensor de áudio e vídeo Vex 1050 HDMI" referrerpolicy="no-referrer">
+            </div>
+            <div class="wb-service-body">
+              <h3 class="wb-service-title">Vex 1050 HDMI</h3>
+              <p class="wb-service-desc">
+                Extensor profissional de áudio e vídeo HDMI com transmissão em Full HD 1080p. Ideal para grandes distâncias.
+              </p>
+              <a
+                href="https://wa.me/5561993191969?text=Olá! Tenho interesse no Vex 1050 HDMI"
+                class="wb-btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Solicitar Orçamento</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="wb-service-card wb-reveal" data-delay="120">
+            <div class="wb-service-thumb">
+              <img src="imagens/produtos/foto-9.png" alt="Câmera inteligente externa iM7 Full Color 360 graus" referrerpolicy="no-referrer">
+            </div>
+            <div class="wb-service-body">
+              <h3 class="wb-service-title">iM7 Full Color</h3>
+              <p class="wb-service-desc">
+                Câmera inteligente externa Wi-Fi com visão noturna colorida, resolução Full HD 360° e detecção de movimento.
+              </p>
+              <a
+                href="https://wa.me/5561993191969?text=Olá! Tenho interesse na câmera iM7 Full Color"
+                class="wb-btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Solicitar Orçamento</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="wb-service-card wb-reveal" data-delay="240">
+            <div class="wb-service-thumb">
+              <img src="imagens/produtos/foto-2.png" alt="Soluções de Casa Inteligente e fechadura digital" referrerpolicy="no-referrer">
+            </div>
+            <div class="wb-service-body">
+              <h3 class="wb-service-title">Casa Inteligente</h3>
+              <p class="wb-service-desc">
+                Automação completa com controle de iluminação, temperatura, cortinas e segurança integrada via smartphone.
+              </p>
+              <a
+                href="https://wa.me/5561993191969?text=Olá! Tenho interesse em Casa Inteligente"
+                class="wb-btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Solicitar Orçamento</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="wb-services-footer wb-reveal" data-delay="120">
+          <a href="serviços.html" class="wb-btn-secondary">
+            <span>Ver Todos os Serviços</span>
+            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Diferenciais -->
+    <section class="wb-differentials-section" id="diferenciais">
+      <div class="wb-container">
+        <div class="wb-section-header wb-reveal">
+          <span class="wb-section-kicker">Credibilidade em Brasília-DF</span>
+          <h2 class="wb-section-title">Por que Escolher a WB?</h2>
+          <p class="wb-section-subtitle">
+            Compromisso técnico do planejamento à manutenção para garantir proteção contínua.
+          </p>
+          <div class="wb-accent-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="wb-differentials-grid">
+          <article class="wb-diff-card wb-reveal" data-delay="0">
+            <div class="wb-diff-icon" aria-hidden="true">
               <i class="fas fa-award"></i>
             </div>
             <h3>Experiência</h3>
             <p>Anos de atuação em Brasília</p>
-          </div>
-        </div>
-        
-        <div class="col-6 col-lg-3">
-          <div class="diferencial-item">
-            <div class="diferencial-icon">
+          </article>
+
+          <article class="wb-diff-card wb-reveal" data-delay="100">
+            <div class="wb-diff-icon" aria-hidden="true">
               <i class="fas fa-tools"></i>
             </div>
             <h3>Instalação</h3>
             <p>Equipe técnica especializada</p>
-          </div>
-        </div>
-        
-        <div class="col-6 col-lg-3">
-          <div class="diferencial-item">
-            <div class="diferencial-icon">
+          </article>
+
+          <article class="wb-diff-card wb-reveal" data-delay="200">
+            <div class="wb-diff-icon" aria-hidden="true">
               <i class="fas fa-mobile-alt"></i>
             </div>
             <h3>Monitoramento</h3>
             <p>Acesso remoto via celular</p>
-          </div>
-        </div>
-        
-        <div class="col-6 col-lg-3">
-          <div class="diferencial-item">
-            <div class="diferencial-icon">
+          </article>
+
+          <article class="wb-diff-card wb-reveal" data-delay="300">
+            <div class="wb-diff-icon" aria-hidden="true">
               <i class="fas fa-hand-holding-usd"></i>
             </div>
             <h3>Preço Justo</h3>
             <p>Orçamento transparente</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos de Clientes -->
+    <section class="wb-testimonials-section" id="depoimentos" aria-labelledby="wb-testimonials-title">
+      <div class="wb-container">
+        <div class="wb-section-header wb-reveal">
+          <span class="wb-section-kicker">Avaliações de Clientes</span>
+          <h2 class="wb-section-title" id="wb-testimonials-title">Depoimentos de Clientes</h2>
+          <p class="wb-section-subtitle">
+            Relatos reais de síndicos, empresários e famílias em Brasília-DF sobre a qualidade da instalação e do atendimento técnico.
+          </p>
+          <div class="wb-accent-line" aria-hidden="true"></div>
+        </div>
+
+        <div
+          class="wb-testimonials-carousel wb-reveal"
+          data-delay="100"
+          role="region"
+          aria-roledescription="carrossel"
+          aria-label="Depoimentos de Clientes"
+        >
+          <div class="wb-testimonials-viewport">
+            <div class="wb-testimonials-track" id="wb-testimonials-track">
+
+              <article class="wb-testimonial-card">
+                <div>
+                  <div class="wb-testimonial-top">
+                    <div class="wb-testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <span class="wb-testimonial-service">CFTV · Park Sul</span>
+                  </div>
+                  <blockquote class="wb-testimonial-quote">
+                    <p>
+                      “Antes tínhamos pontos cegos na garagem e cabos expostos de uma instalação antiga. A equipe da WB refez todo o cabeamento com organização impecável e hoje acompanhamos todas as câmeras pelo celular sem falhas.”
+                    </p>
+                  </blockquote>
+                </div>
+                <footer class="wb-testimonial-author">
+                  <div class="wb-testimonial-avatar" aria-hidden="true">RM</div>
+                  <div>
+                    <strong class="wb-testimonial-name">Ricardo Menezes</strong>
+                    <span class="wb-testimonial-role">Síndico · Residencial Park Sul</span>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="wb-testimonial-card">
+                <div>
+                  <div class="wb-testimonial-top">
+                    <div class="wb-testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <span class="wb-testimonial-service">Alarme e CFTV · Asa Norte</span>
+                  </div>
+                  <blockquote class="wb-testimonial-quote">
+                    <p>
+                      “Precisávamos proteger a clínica fora do horário comercial com agilidade. Fizeram a vistoria no mesmo dia, explicaram cada equipamento sem empurrar itens desnecessários e entregaram tudo funcionando no prazo.”
+                    </p>
+                  </blockquote>
+                </div>
+                <footer class="wb-testimonial-author">
+                  <div class="wb-testimonial-avatar" aria-hidden="true">CF</div>
+                  <div>
+                    <strong class="wb-testimonial-name">Camila Ferreira</strong>
+                    <span class="wb-testimonial-role">Sócia-diretora · Clínica Odonto Asa Norte</span>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="wb-testimonial-card">
+                <div>
+                  <div class="wb-testimonial-top">
+                    <div class="wb-testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <span class="wb-testimonial-service">Cerca Elétrica e DVR · SIA</span>
+                  </div>
+                  <blockquote class="wb-testimonial-quote">
+                    <p>
+                      “Nosso galpão no SIA operava com gravadores antigos que perdiam histórico. A WB atualizou o sistema para Full HD com backup seguro e atendimento rápido sempre que precisamos de ajuste técnico.”
+                    </p>
+                  </blockquote>
+                </div>
+                <footer class="wb-testimonial-author">
+                  <div class="wb-testimonial-avatar" aria-hidden="true">LA</div>
+                  <div>
+                    <strong class="wb-testimonial-name">Leonardo Almeida</strong>
+                    <span class="wb-testimonial-role">Gerente Operacional · Distribuidora SIA</span>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="wb-testimonial-card">
+                <div>
+                  <div class="wb-testimonial-top">
+                    <div class="wb-testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <span class="wb-testimonial-service">Câmeras Wi-Fi · Jardim Botânico</span>
+                  </div>
+                  <blockquote class="wb-testimonial-quote">
+                    <p>
+                      “Instalamos câmeras externas iM7 e sensores de presença em nossa residência. A equipe foi extremamente pontual, deixou o ambiente limpo após o serviço e nos treinou para usar o aplicativo com facilidade.”
+                    </p>
+                  </blockquote>
+                </div>
+                <footer class="wb-testimonial-author">
+                  <div class="wb-testimonial-avatar" aria-hidden="true">PS</div>
+                  <div>
+                    <strong class="wb-testimonial-name">Patrícia Souza</strong>
+                    <span class="wb-testimonial-role">Moradora · Condomínio Jardim Botânico</span>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="wb-testimonial-card">
+                <div>
+                  <div class="wb-testimonial-top">
+                    <div class="wb-testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <span class="wb-testimonial-service">Portão e Concertina · Águas Claras</span>
+                  </div>
+                  <blockquote class="wb-testimonial-quote">
+                    <p>
+                      “O portão apresentava falhas constantes de abertura nos horários de pico. Após a troca do motor e a instalação dos sensores de segurança pela WB, ganhamos agilidade na entrada e muito mais tranquilidade.”
+                    </p>
+                  </blockquote>
+                </div>
+                <footer class="wb-testimonial-author">
+                  <div class="wb-testimonial-avatar" aria-hidden="true">AN</div>
+                  <div>
+                    <strong class="wb-testimonial-name">André Nogueira</strong>
+                    <span class="wb-testimonial-role">Diretor Administrativo · Colégio Águas Claras</span>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="wb-testimonial-card">
+                <div>
+                  <div class="wb-testimonial-top">
+                    <div class="wb-testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                      <i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <span class="wb-testimonial-service">Automação e Alarme · Taguatinga</span>
+                  </div>
+                  <blockquote class="wb-testimonial-quote">
+                    <p>
+                      “Desde o orçamento transparente até o pós-venda, o profissionalismo fez toda a diferença. Hoje recebo alertas em tempo real no celular e tenho total confiança no sistema instalado na minha loja.”
+                    </p>
+                  </blockquote>
+                </div>
+                <footer class="wb-testimonial-author">
+                  <div class="wb-testimonial-avatar" aria-hidden="true">GB</div>
+                  <div>
+                    <strong class="wb-testimonial-name">Gustavo Barbosa</strong>
+                    <span class="wb-testimonial-role">Proprietário · Auto Center Taguatinga</span>
+                  </div>
+                </footer>
+              </article>
+
+            </div>
+          </div>
+
+          <div class="wb-carousel-controls">
+            <div class="wb-carousel-dots" id="wb-testimonials-dots" role="tablist" aria-label="Selecionar página de depoimentos">
+              <button type="button" class="wb-carousel-dot is-active" aria-label="Depoimentos 1" aria-selected="true"></button>
+              <button type="button" class="wb-carousel-dot" aria-label="Depoimentos 2" aria-selected="false"></button>
+            </div>
+
+            <div class="wb-carousel-arrows">
+              <button
+                type="button"
+                id="wb-testimonials-prev"
+                class="wb-carousel-btn"
+                aria-label="Depoimentos anteriores"
+              >
+                <i class="fas fa-arrow-left" aria-hidden="true"></i>
+              </button>
+              <button
+                type="button"
+                id="wb-testimonials-next"
+                class="wb-carousel-btn"
+                aria-label="Próximos depoimentos"
+              >
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CTA -->
-  <section class="cta-section">
-    <div class="container">
-      <div class="cta-content">
-        <h2>Pronto para Proteger seu Patrimônio?</h2>
-        <p>Orçamento gratuito e sem compromisso. Atendemos toda Brasília-DF.</p>
-        <a href="https://wa.me/5561993191969" class="btn-cta-large" target="_blank">
-          <i class="fab fa-whatsapp"></i>
-          Falar no WhatsApp Agora
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer" id="contato">
-    <div class="container">
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-4">
-          <h4>WB Segurança Eletrônica</h4>
-          <p>Especialistas em segurança eletrônica em Brasília-DF. Oferecemos soluções completas em câmeras de segurança, alarmes, cerca elétrica e automação residencial.</p>
-          <div class="social-links">
-            <a href="https://www.instagram.com/wb.segurancaeletronica/" target="_blank">
-              <i class="fab fa-instagram"></i>
-            </a>
-            <a href="https://wa.me/5561993191969" target="_blank">
-              <i class="fab fa-whatsapp"></i>
+    <!-- Chamada para Ação -->
+    <section class="wb-cta-section">
+      <div class="wb-cta-glow" aria-hidden="true"></div>
+      <div class="wb-container">
+        <div class="wb-cta-content">
+          <h2 class="wb-reveal" data-delay="0">Pronto para Proteger seu Patrimônio?</h2>
+          <p class="wb-reveal" data-delay="120">
+            Orçamento gratuito e sem compromisso. Atendemos toda Brasília-DF.
+          </p>
+          <div class="wb-reveal" data-delay="240">
+            <a href="https://wa.me/5561993191969" class="wb-btn-primary" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              <span>Falar no WhatsApp Agora</span>
             </a>
           </div>
         </div>
-        
-        <div class="col-md-6 col-lg-4">
-          <h4>Contato</h4>
-          <ul class="footer-contact">
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="wb-footer" id="contato">
+    <div class="wb-container">
+      <div class="wb-footer-grid">
+        <div>
+          <a class="wb-footer-brand" href="index.html">
+            <span class="wb-footer-brand-logo">
+              <img src="imagens/header-footer/logo.png" alt="WB Segurança Eletrônica" referrerpolicy="no-referrer">
+            </span>
+            <span>WB Segurança Eletrônica</span>
+          </a>
+          <p class="wb-footer-desc">
+            Especialistas em segurança eletrônica em Brasília-DF. Oferecemos soluções completas em câmeras de segurança, alarmes, cerca elétrica e automação residencial.
+          </p>
+          <div class="wb-footer-social">
+            <a href="https://www.instagram.com/wb.segurancaeletronica/" target="_blank" rel="noopener noreferrer" aria-label="Instagram WB Segurança Eletrônica">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/5561993191969" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp WB Segurança Eletrônica">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="wb-footer-heading">Navegação</h4>
+          <ul class="wb-footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="serviços.html">Serviços</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+            <li><a href="https://wa.me/5561993191969" target="_blank" rel="noopener noreferrer">Solicitar Orçamento</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="wb-footer-heading">Contato</h4>
+          <ul class="wb-footer-contact-list">
             <li>
-              <i class="fab fa-whatsapp"></i>
-              <a href="https://wa.me/5561993191969">(61) 99319-1969</a>
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              <a href="https://wa.me/5561993191969" target="_blank" rel="noopener noreferrer">(61) 99319-1969</a>
             </li>
             <li>
-              <i class="fas fa-phone"></i>
+              <i class="fas fa-phone" aria-hidden="true"></i>
               <a href="tel:+5561993191969">(61) 99319-1969</a>
             </li>
             <li>
-              <i class="fas fa-map-marker-alt"></i>
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
               <span>Brasília - DF</span>
             </li>
             <li>
-              <i class="fas fa-clock"></i>
+              <i class="fas fa-clock" aria-hidden="true"></i>
               <span>Seg-Sáb: 8h às 18h</span>
             </li>
           </ul>
         </div>
-        
-        <div class="col-md-6 col-lg-4">
-          <h4>Links Rápidos</h4>
-          <a href="index.html">Home</a>
-          <a href="serviços.html">Serviços</a>
-          <a href="quem-somos.html">Quem Somos</a>
-          <a href="https://wa.me/5561993191969">Solicitar Orçamento</a>
-        </div>
       </div>
-      
-      <div class="footer-bottom">
-        <p>&copy; 2024 WB Segurança Eletrônica. Todos os direitos reservados.</p>
+
+      <div class="wb-footer-bottom">
+        <p>&copy; <span id="wb-year">2024</span> WB Segurança Eletrônica. Todos os direitos reservados.</p>
+        <span>Segurança Eletrônica · Brasília-DF</span>
       </div>
     </div>
   </footer>
 
-  <!-- WhatsApp Float -->
-  <a href="https://wa.me/5561993191969" class="whatsapp-float" target="_blank">
-    <i class="fab fa-whatsapp"></i>
+  <!-- Botão Flutuante WhatsApp -->
+  <a
+    href="https://wa.me/5561993191969"
+    class="wb-whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar pelo WhatsApp"
+  >
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
   </a>
 
-  <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  
-  <script>
-    // Atualizar ano
-    document.querySelector('.footer-bottom p').innerHTML = 
-      `&copy; ${new Date().getFullYear()} WB Segurança Eletrônica. Todos os direitos reservados.`;
-    
-    // Fechar menu mobile ao clicar
-    document.querySelectorAll('.nav-link').forEach(link => {
-      link.addEventListener('click', () => {
-        const navbarCollapse = document.querySelector('.navbar-collapse');
-        if (navbarCollapse.classList.contains('show')) {
-          navbarCollapse.classList.remove('show');
-        }
-      });
-    });
-  </script>
+  <script src="js/wb-motion.js" defer></script>
 </body>
 </html>

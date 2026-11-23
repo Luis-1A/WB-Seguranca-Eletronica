@@ -1,0 +1,1076 @@
+Agora entendi o nível de detalhamento que você está exigindo. Você não quer simplesmente pedir para uma IA colocar animações no site. Você quer entregar uma direção artística completa, quase como um roteiro de produção: cada elemento precisa ter uma entrada, um movimento, uma duração, uma transição e um comportamento definidos.
+
+E tem uma diferença importante: não quero um site com 50 animações aleatórias. Quero um site em que todas as animações pareçam fazer parte da mesma experiência.
+
+Vou trabalhar com as três páginas reais do projeto:
+
+* `index.html`: página inicial.
+
+* `serviços.html`: catálogo de serviços.
+
+* `quem-somos.html`: apresentação institucional.
+
+Também vou considerar os recursos existentes, como o logotipo, as imagens de câmeras, alarmes, DVR, motores e as imagens institucionais.
+
+### Direção artística: WB Segurança Eletrônica
+
+![CCTV & Security Systems Professional Web · Built with Blink](https://images.openai.com/static-rsc-4/Ty6gC7SNg8YpPdJ0In5ntu5jZG31Ey7F2mezpOw_N2JL-eGNLqyEz3DSZrQIWoqgsTars7BUIySIpwWzVuKESnSdkOWRBQfaLkWjmtrLi1UOZexILe_IW2hkqdv8E4PY1PqlJ4B3UIfhC08sBXBII-n8nH-na7ac_zI-e0O1ApL2ooINI7AOJ-ER5BV9WgiQ?purpose=fullsize)
+
+![Close up of CCTV camera with infrared light over defocused background with copy space](https://images.openai.com/static-rsc-4/XynGoe2hUNKr6lBEYQ98vESNlQOcASYHnv8T2-fvTn6h9bR_Ng-XrowW5Gso4O18VkH2H7jutypx9A3TE1C864u72j5pddhNMNlYEHIHG076QyPoC9aow3lF78VpDOeTxAw3JK1oFUxyzalqQOwA7y4lWZoXw47i7KZ2CO5hloN0xDTOUSbTbvnm8n-U7IsR?purpose=fullsize)
+
+![Ausra | Engenharia Elétrica e Soluções Digitais](https://images.openai.com/static-rsc-4/A8Z6xhf8WkXpnuWd1evbjfLO86m3qBWlbepF7vAsIzOGeiG9wV9eWevKM8T-LGGDAI6NMYVp3cd9xXoOEUrs76A7uo_XJQnltFYV76AHCwNCLBMPUaFWEkK8wWM161vqG0CpRI-SaR8Xcb_jpYLooILooIiDiVz2EynJDL_ikvI6F8ojfG6RBdTOmVH9rUlm?purpose=fullsize)
+
+Conceito: tecnologia, proteção e confiança.
+
+A experiência deverá misturar:
+
+* Animações cinematográficas discretas.
+
+* Movimentos precisos e suaves.
+
+* Elementos que surgem progressivamente.
+
+* Transições sofisticadas entre seções.
+
+* Microinterações em botões, links e cartões.
+
+* Uma composição visual que pareça cuidadosamente projetada.
+
+A identidade não deverá parecer um videogame, um painel de monitoramento ou um template genérico de tecnologia.
+
+### 1\. COMANDO DEFINITIVO: ANIMAÇÕES E REFORMULAÇÃO VISUAL
+
+Este é o comando que eu entregaria à IA que vai trabalhar no código. Ele especifica inclusive o comportamento de partículas, letras, sombras, imagens, botões e transições.
+
+# PROJETO DE DIREÇÃO ARTÍSTICA, ANIMAÇÕES CINEMATOGRÁFICAS E REFORMULAÇÃO VISUAL — WB SEGURANÇA ELETRÔNICA
+
+Você é responsável pela direção de arte, design de interface, motion design e implementação front-end deste projeto.
+
+Sua missão é transformar o site existente da WB Segurança Eletrônica em uma experiência visual extraordinária, sofisticada, moderna e profissional.
+
+Não quero apenas uma reformulação de cores ou alguns efeitos CSS.
+
+Quero uma reconstrução cuidadosa da experiência visual, com animações planejadas individualmente, transições cinematográficas, movimentos naturais, hierarquia visual impecável e atenção aos mínimos detalhes.
+
+A qualidade da execução deverá ser comparável à de um site institucional desenvolvido por uma agência especializada em design e experiências digitais.
+
+Atenção: o projeto já existe. Você deverá trabalhar sobre os arquivos existentes, preservando suas funcionalidades, informações empresariais, contatos, imagens úteis e estrutura de navegação.
+
+---
+
+# PARTE 1 — CONCEITO VISUAL E DIREÇÃO ARTÍSTICA
+
+## 1.1. Personalidade visual
+
+A WB Segurança Eletrônica precisa transmitir três sensações principais:
+
+1. Segurança.
+2. Tecnologia.
+3. Confiança.
+
+Toda decisão visual deverá contribuir para pelo menos uma dessas sensações.
+
+A interface precisa parecer moderna, mas não futurista demais.
+
+Não quero circuitos decorativos em todos os cantos, hologramas, painéis falsos, números aleatórios ou elementos que pareçam retirados de um filme de ficção científica.
+
+Quero sofisticação através de composição, tipografia, iluminação, profundidade, movimento e espaço negativo.
+
+## 1.2. Paleta de cores
+
+Utilize como direção inicial:
+
+- Azul-marinho profundo: #0B1730.
+- Azul institucional: #142B4F.
+- Azul secundário: #1D3D67.
+- Laranja de destaque: #F28C28.
+- Branco: #FFFFFF.
+- Fundo claro: #F5F7FA.
+- Cinza de texto: #596579.
+- Cinza de bordas: #E4E9F0.
+
+O laranja deverá ser utilizado para destacar ações e pequenos detalhes.
+
+Não utilize laranja como fundo predominante de todas as seções.
+
+O azul-marinho deverá aparecer principalmente no cabeçalho, em determinadas áreas de destaque e em elementos institucionais.
+
+Alterne seções claras e escuras de maneira planejada.
+
+Não coloque gradientes em absolutamente tudo.
+
+## 1.3. Sistema de profundidade
+
+A interface deverá apresentar três níveis de profundidade:
+
+Nível 1: fundo.
+
+Nível 2: elementos de conteúdo.
+
+Nível 3: elementos em destaque.
+
+Utilize sombras suaves, bordas delicadas e diferenças sutis de iluminação.
+
+Os elementos não deverão parecer flutuar exageradamente.
+
+## 1.4. Sistema tipográfico
+
+Escolha uma família tipográfica moderna, como Manrope ou Inter.
+
+Estabeleça uma hierarquia rigorosa:
+
+- H1: 52 a 64 px no desktop.
+- H2: 36 a 44 px.
+- H3: 21 a 25 px.
+- Subtítulos: 17 a 20 px.
+- Textos: 15 a 17 px.
+- Informações auxiliares: 12 a 14 px.
+
+Essas medidas deverão ser adaptadas para telas menores.
+
+Utilize line-height adequado.
+
+Não deixe os títulos excessivamente comprimidos.
+
+Não utilize letras enormes apenas para preencher espaço.
+
+Cada título precisa ter proporção compatível com sua seção.
+
+---
+
+# PARTE 2 — ANIMAÇÃO DE ABERTURA DO SITE
+
+A abertura deverá ser uma experiência cuidadosamente construída.
+
+Não quero que a página inteira simplesmente apareça de uma vez.
+
+Quero uma entrada progressiva, elegante e rápida.
+
+Duração aproximada da sequência: 1,8 a 2,5 segundos.
+
+A animação não deverá impedir a navegação.
+
+## 2.1. Primeiro instante: preparação da cena
+
+No primeiro quadro:
+
+- O fundo da página aparece em uma tonalidade azul-marinho.
+- O cabeçalho está inicialmente em estado visual discreto.
+- O conteúdo principal começa com opacidade zero.
+- Não deverá existir uma tela de carregamento artificial.
+- Não deverá existir uma barra de porcentagem falsa.
+
+A entrada deverá acontecer diretamente sobre a própria página.
+
+## 2.2. Entrada do cabeçalho
+
+Primeiro, o cabeçalho deverá aparecer.
+
+A sequência será:
+
+1. O fundo do cabeçalho surge com opacidade progressiva.
+2. O logotipo aparece com um pequeno deslocamento vertical.
+3. O nome da empresa ganha nitidez.
+4. Os links de navegação aparecem individualmente.
+5. O botão de orçamento entra por último.
+
+Cada link deverá aparecer com um pequeno intervalo entre o anterior e o seguinte.
+
+Utilize deslocamentos pequenos, entre 8 e 14 pixels.
+
+Não faça os elementos voarem de longe.
+
+O movimento deve parecer preciso e controlado.
+
+## 2.3. Entrada do conteúdo principal
+
+Depois do cabeçalho:
+
+1. A pequena identificação da seção aparece.
+2. O título principal começa a surgir.
+3. O subtítulo aparece em seguida.
+4. Os botões entram individualmente.
+5. A imagem principal aparece com uma transição de revelação.
+
+A imagem não deverá surgir simplesmente aumentando de tamanho.
+
+Utilize uma máscara de revelação com movimento horizontal ou vertical suave.
+
+A imagem deverá permanecer perfeitamente proporcional.
+
+## 2.4. Curva de animação
+
+Utilize curvas naturais, como:
+
+cubic-bezier(0.22, 1, 0.36, 1).
+
+Evite movimentos lineares em animações de entrada.
+
+Acelerações e desacelerações deverão parecer naturais.
+
+Não utilize bounce em todos os elementos.
+
+---
+
+# PARTE 3 — CABEÇALHO E NAVEGAÇÃO
+
+O cabeçalho será um dos elementos mais importantes do projeto.
+
+## 3.1. Estado inicial
+
+O cabeçalho deverá apresentar:
+
+- Logotipo à esquerda.
+- Navegação central ou alinhada de maneira equilibrada.
+- Botão de orçamento à direita.
+
+A altura deverá ficar aproximadamente entre 76 e 90 pixels no desktop.
+
+Não deixe o cabeçalho ocupar uma parte excessiva da tela.
+
+## 3.2. Efeito durante a rolagem
+
+Quando o visitante começar a rolar a página:
+
+1. O cabeçalho deverá manter sua posição.
+2. O fundo deverá adquirir uma aparência mais sólida.
+3. Uma sombra muito suave deverá aparecer.
+4. A altura poderá diminuir discretamente.
+5. A transição deverá acontecer sem saltos.
+
+A mudança deverá durar aproximadamente 250 a 350 milissegundos.
+
+Não aplique mudanças bruscas de tamanho.
+
+## 3.3. Links
+
+Cada link deverá apresentar uma animação própria.
+
+Quando o cursor entrar:
+
+- A cor muda gradualmente.
+- Um pequeno indicador inferior aparece.
+- O indicador cresce horizontalmente a partir do centro.
+- O texto permanece na mesma posição.
+- Não deverá existir aumento repentino de tamanho.
+
+Quando o cursor sair, o indicador desaparece suavemente.
+
+A página ativa deverá manter seu indicador visível.
+
+## 3.4. Botão de orçamento
+
+O botão deverá ter:
+
+- Fundo laranja.
+- Texto branco.
+- Bordas arredondadas moderadamente.
+- Sombra muito discreta.
+
+Ao passar o cursor:
+
+1. O fundo muda levemente de tonalidade.
+2. O botão sobe aproximadamente 2 pixels.
+3. A sombra aumenta discretamente.
+4. O ícone apresenta um pequeno deslocamento.
+
+Ao clicar, deverá existir um feedback visual rápido.
+
+Não utilize pulsação contínua.
+
+## 3.5. Menu mobile
+
+No celular, o menu deverá abrir com uma transição suave.
+
+A sequência:
+
+1. O botão de menu muda de aparência.
+2. O painel aparece.
+3. Os links entram individualmente.
+4. O botão de orçamento aparece por último.
+
+O fechamento deverá ser igualmente suave.
+
+O menu deverá fechar ao selecionar uma página, pressionar Escape ou tocar fora do painel, quando aplicável.
+
+---
+
+# PARTE 4 — PÁGINA INICIAL: index.html
+
+A página inicial deverá ser a experiência visual mais elaborada do projeto.
+
+Ela deverá apresentar a empresa de maneira clara e impressionante.
+
+## 4.1. HERO PRINCIPAL
+
+O hero deverá ocupar aproximadamente 650 a 760 pixels de altura no desktop, respeitando a altura disponível da tela.
+
+Não deverá parecer uma faixa publicitária.
+
+Quero uma composição visual dividida em duas áreas:
+
+Lado esquerdo:
+- Identificação da empresa.
+- Título principal.
+- Texto explicativo.
+- Botões.
+- Pequena informação de atendimento.
+
+Lado direito:
+- Imagem de segurança eletrônica.
+- Elementos gráficos discretos.
+- Profundidade visual.
+
+A imagem deverá ser a protagonista visual do lado direito.
+
+Não coloque cinco cartões flutuantes sobre ela.
+
+### Animação do título
+
+O título deverá aparecer em três etapas:
+
+1. Primeira linha.
+2. Segunda linha.
+3. Destaque da expressão principal.
+
+Cada linha deverá surgir com uma pequena transição vertical e opacidade progressiva.
+
+O texto deverá permanecer legível durante toda a animação.
+
+Não utilize efeito de máquina de escrever em todos os títulos.
+
+### Animação do subtítulo
+
+O subtítulo deverá aparecer aproximadamente 150 milissegundos depois do título.
+
+A entrada deverá ser suave.
+
+Utilize um deslocamento vertical de aproximadamente 12 pixels.
+
+### Animação dos botões
+
+O primeiro botão aparece.
+
+Depois de aproximadamente 120 milissegundos, aparece o segundo.
+
+Os botões deverão ter o mesmo alinhamento vertical e proporções coerentes.
+
+### Animação da imagem
+
+A imagem principal deverá aparecer através de uma máscara.
+
+A máscara deverá se expandir gradualmente até revelar toda a imagem.
+
+Duração aproximada: 900 milissegundos.
+
+A imagem poderá apresentar um movimento inicial de escala muito discreto, terminando em escala normal.
+
+Não utilize zoom exagerado.
+
+### Movimento contínuo da imagem
+
+Depois da entrada, a imagem poderá apresentar uma oscilação visual praticamente imperceptível.
+
+A amplitude deverá ser de aproximadamente 3 a 5 pixels.
+
+O ciclo poderá durar entre 7 e 10 segundos.
+
+O movimento deverá ser lento e elegante.
+
+Não deverá parecer que a imagem está pulando.
+
+---
+
+# PARTE 5 — SEÇÃO DE SERVIÇOS DA PÁGINA INICIAL
+
+A seção existente de serviços deverá ser visualmente reconstruída.
+
+Título:
+
+Nossos Serviços
+
+O título deverá aparecer centralizado ou alinhado conforme a composição escolhida.
+
+Abaixo dele, poderá existir um subtítulo curto.
+
+## 5.1. Entrada da seção
+
+Quando a seção se aproximar da área visível:
+
+1. O título aparece.
+2. O subtítulo surge.
+3. Os cartões começam a entrar.
+4. Cada cartão aparece com um intervalo de aproximadamente 100 a 140 milissegundos.
+
+A animação deverá acontecer apenas uma vez por carregamento, evitando que os elementos desapareçam e reapareçam constantemente durante a rolagem.
+
+## 5.2. Cartões
+
+Os cartões deverão possuir:
+
+- Fundo branco.
+- Bordas discretas.
+- Imagem bem dimensionada.
+- Título.
+- Descrição.
+- Botão ou link de ação.
+
+Todos deverão compartilhar as mesmas dimensões visuais.
+
+### Animação de entrada
+
+Cada cartão deverá começar com:
+
+- Opacidade zero.
+- Deslocamento vertical de 22 pixels.
+- Escala de 0,985.
+
+Ao entrar na área visível:
+
+- A opacidade aumenta para 1.
+- O deslocamento retorna a zero.
+- A escala retorna a 1.
+
+Duração: aproximadamente 650 milissegundos.
+
+### Interação com o cursor
+
+Quando o cursor entrar no cartão:
+
+1. O cartão sobe entre 4 e 6 pixels.
+2. A sombra aumenta levemente.
+3. A imagem recebe uma ampliação máxima de aproximadamente 1,025.
+4. O título poderá mudar discretamente de cor.
+5. O botão poderá apresentar um deslocamento horizontal de 2 pixels.
+
+Todos os movimentos deverão ocorrer em conjunto, sem atrasos perceptíveis.
+
+Quando o cursor sair, todos os elementos retornam suavemente à posição original.
+
+Não transforme os cartões em elementos tridimensionais.
+
+---
+
+# PARTE 6 — SEÇÃO DE DIFERENCIAIS
+
+A seção "Por que Escolher a WB?" deverá transmitir credibilidade.
+
+Os quatro diferenciais existentes deverão ter apresentação consistente:
+
+- Experiência.
+- Instalação.
+- Monitoramento.
+- Preço Justo.
+
+Cada diferencial deverá possuir um ícone visual coerente.
+
+Os ícones deverão pertencer à mesma família visual.
+
+Não misture ícones 3D, emojis e desenhos de estilos diferentes.
+
+### Animação dos ícones
+
+Quando a seção entrar na tela:
+
+1. O contêiner do ícone aparece.
+2. O ícone surge com escala de 0,9 para 1.
+3. O título aparece.
+4. A descrição surge discretamente.
+
+O efeito deverá durar entre 400 e 600 milissegundos.
+
+### Interação
+
+No hover:
+
+- O ícone poderá deslocar-se 2 pixels.
+- A cor de destaque poderá ficar um pouco mais intensa.
+- O cartão poderá ganhar uma sombra suave.
+
+Não faça o ícone girar completamente.
+
+Não faça os quatro elementos pulsarem continuamente.
+
+---
+
+# PARTE 7 — SEÇÃO DE CHAMADA PARA AÇÃO
+
+A seção "Pronto para Proteger seu Patrimônio?" deverá ser visualmente marcante.
+
+Utilize o azul-marinho como base.
+
+Crie uma composição que tenha:
+
+- Título destacado.
+- Texto explicativo.
+- Botão de contato.
+- Elementos decorativos mínimos.
+
+O fundo poderá possuir um gradiente azul extremamente discreto.
+
+Adicione uma iluminação radial muito suave em uma região lateral.
+
+Essa iluminação deverá ser estática ou ter movimento praticamente imperceptível.
+
+### Animação de entrada
+
+Primeiro aparece o fundo.
+
+Depois aparece o título.
+
+Em seguida aparece o texto.
+
+Por último entra o botão.
+
+A sequência deverá ser curta, com duração total aproximada de 900 milissegundos.
+
+---
+
+# PARTE 8 — PÁGINA DE SERVIÇOS
+
+Arquivo: serviços.html.
+
+Esta página deverá apresentar todos os serviços existentes de maneira organizada e visualmente refinada.
+
+Serviços que precisam ser preservados:
+
+- Câmeras de Segurança.
+- DVR / NVR.
+- Sensores e Detectores.
+- Cerca Elétrica.
+- Sistemas de Alarme.
+- Concertina.
+- CFTV Completo.
+- Motor de Portão.
+
+Não elimine nenhum deles.
+
+## 8.1. Cabeçalho da página
+
+O título "Nossos Serviços" deverá aparecer em uma seção de introdução.
+
+A composição deverá possuir um fundo visualmente diferente do restante do catálogo.
+
+Utilize um fundo azul muito claro ou azul-marinho, conforme a direção artística final.
+
+O título deverá entrar com uma animação de revelação.
+
+O subtítulo deverá aparecer logo depois.
+
+## 8.2. Catálogo
+
+Utilize uma grade responsiva.
+
+Desktop: quatro colunas quando houver largura suficiente.
+
+Tablet: duas colunas.
+
+Celular: uma coluna ou duas apenas quando houver espaço confortável.
+
+Cada cartão deverá possuir proporções consistentes.
+
+Não deixe um cartão muito maior que outro sem necessidade.
+
+## 8.3. Animação individual
+
+Cada cartão deverá possuir uma animação de entrada independente.
+
+A ordem será da esquerda para a direita e de cima para baixo.
+
+O intervalo deverá ser de aproximadamente 80 a 120 milissegundos.
+
+A animação deverá combinar:
+
+- Opacidade.
+- Pequeno deslocamento vertical.
+- Escala quase imperceptível.
+
+Não utilize rotações aleatórias.
+
+## 8.4. Imagens
+
+As imagens deverão permanecer centralizadas ou corretamente enquadradas.
+
+Não estique as fotografias.
+
+Não corte partes importantes dos equipamentos.
+
+Se a imagem possuir fundo branco, preserve uma apresentação limpa.
+
+Ao passar o cursor:
+
+- A imagem aumenta discretamente.
+- O cartão ganha uma sombra delicada.
+- O título recebe uma pequena mudança de cor.
+
+A ampliação deverá ocorrer dentro dos limites do próprio cartão.
+
+Não permita que a imagem ultrapasse o contêiner.
+
+## 8.5. Chamada final
+
+A seção "Não encontrou o que procurava?" deverá funcionar como encerramento natural do catálogo.
+
+Ela deverá surgir com uma animação de entrada suave.
+
+O botão "Falar com Especialista" deverá receber destaque.
+
+---
+
+# PARTE 9 — PÁGINA QUEM SOMOS
+
+Arquivo: quem-somos.html.
+
+Esta página deverá ter uma apresentação mais institucional e humana.
+
+Não quero uma sequência de cartões iguais aos da página de serviços.
+
+A composição deverá ser mais editorial.
+
+## 9.1. Abertura
+
+O título "Quem Somos" deverá aparecer com uma entrada suave.
+
+O texto complementar deverá surgir logo abaixo.
+
+Utilize um espaço visual generoso.
+
+## 9.2. Apresentação da empresa
+
+A seção "WB Segurança Eletrônica" deverá ter uma composição equilibrada entre texto e imagem.
+
+A imagem deverá aparecer com uma máscara de revelação.
+
+O texto deverá surgir com um pequeno deslocamento horizontal.
+
+Não coloque os dois elementos entrando exatamente ao mesmo tempo.
+
+A entrada deverá parecer coreografada.
+
+## 9.3. Nossa história
+
+A seção "Nossa História" deverá possuir uma apresentação editorial.
+
+Utilize uma linha visual de apoio, quando fizer sentido.
+
+O texto deverá ser dividido em blocos legíveis.
+
+Não transforme a história em uma parede de texto.
+
+Cada bloco deverá ter largura adequada para leitura.
+
+## 9.4. Parallax
+
+O elemento existente identificado como #parallax poderá ser preservado e aprimorado.
+
+Entretanto, o movimento deverá ser muito discreto.
+
+A imagem não deverá se mover rapidamente.
+
+A posição deverá acompanhar suavemente a rolagem.
+
+Não utilize parallax pesado em celulares.
+
+Em dispositivos com movimento reduzido, desative o efeito.
+
+## 9.5. Diferenciais
+
+Os diferenciais existentes:
+
+- Experiência.
+- Tecnologia.
+- Atendimento.
+- Suporte.
+
+Deverão possuir ícones consistentes.
+
+A entrada deverá acontecer individualmente.
+
+Não utilize efeitos exagerados.
+
+## 9.6. Indicadores numéricos
+
+A seção de estatísticas existente apresenta:
+
+- +500 Clientes Atendidos.
+- +1000 Instalações.
+- 24h Suporte Técnico.
+- 100% Satisfação.
+
+Preserve os valores existentes, sem inventar novos números.
+
+Os números poderão apresentar uma animação de contagem progressiva.
+
+A contagem deverá começar quando a seção entrar na tela.
+
+Duração aproximada: 1,2 a 1,8 segundos.
+
+O número final deverá permanecer correto.
+
+Não reinicie a contagem toda vez que o visitante subir e descer a página.
+
+## 9.7. Encerramento
+
+A seção "Pronto para Proteger o Que é Seu?" deverá encerrar a página com uma composição elegante.
+
+O botão de contato deverá ter uma animação de hover consistente com o restante do projeto.
+
+---
+
+# PARTE 10 — ANIMAÇÕES DE MICROINTERAÇÃO
+
+Cada interação deverá possuir feedback visual.
+
+## 10.1. Botões
+
+Todos os botões deverão ter:
+
+- Estado normal.
+- Estado hover.
+- Estado active.
+- Estado focus.
+- Estado disabled, quando aplicável.
+
+O hover deverá durar aproximadamente 180 a 250 milissegundos.
+
+O active deverá produzir uma pequena compressão visual, sem deformar o botão.
+
+## 10.2. Links
+
+Os links deverão mudar de aparência suavemente.
+
+Não altere o tamanho da fonte durante o hover.
+
+Isso evita que os elementos vizinhos se movimentem.
+
+## 10.3. Imagens
+
+As imagens poderão possuir pequenas transições de escala.
+
+Não utilize filtros que prejudiquem a qualidade ou a fidelidade das fotografias.
+
+## 10.4. WhatsApp flutuante
+
+O botão flutuante deverá permanecer visível sem atrapalhar o conteúdo.
+
+Não quero pulsação infinita.
+
+Utilize uma sombra discreta e um pequeno feedback quando o visitante interagir.
+
+No celular, respeite a área segura inferior da tela.
+
+## 10.5. Rolagem
+
+A rolagem deverá permanecer natural.
+
+Não implemente scroll hijacking.
+
+Não force o visitante a passar por animações antes de acessar o conteúdo.
+
+O visitante deverá ter controle total da navegação.
+
+---
+
+# PARTE 11 — SISTEMA DE PARTÍCULAS E DETALHES DECORATIVOS
+
+Quero alguns detalhes visuais relacionados à tecnologia, mas com muito controle.
+
+Não transforme o fundo em uma tempestade de partículas.
+
+Utilize elementos decorativos apenas nas áreas em que contribuam para a composição.
+
+Possibilidades:
+
+- Pequenos pontos luminosos.
+- Linhas geométricas discretas.
+- Gradientes radiais.
+- Pequenos detalhes em laranja.
+- Linhas finas de separação.
+
+## 11.1. Comportamento das partículas
+
+Se utilizar partículas:
+
+- Utilize poucas partículas.
+- Mantenha baixa opacidade.
+- Utilize movimentos lentos.
+- Não permita que cubram textos.
+- Não permita que disputem atenção com imagens.
+- Evite movimentos aleatórios muito rápidos.
+
+A animação deverá ser executada de maneira eficiente.
+
+Se necessário, utilize CSS ou SVG em vez de bibliotecas pesadas.
+
+## 11.2. Linhas decorativas
+
+As linhas poderão aparecer com uma animação de desenho.
+
+O comprimento deverá crescer progressivamente.
+
+A opacidade deverá aumentar junto com o crescimento.
+
+Não desenhe linhas sobre o texto.
+
+Não utilize linhas decorativas em todas as seções.
+
+---
+
+# PARTE 12 — TRANSIÇÕES ENTRE PÁGINAS
+
+A navegação deverá possuir uma continuidade visual.
+
+Ao navegar entre as três páginas:
+
+- Utilize uma transição curta de opacidade.
+- Evite flashes brancos.
+- Evite telas vazias.
+- Evite animações que atrasem o acesso ao conteúdo.
+- Preserve o funcionamento dos links.
+
+Se implementar View Transitions API, forneça uma alternativa para navegadores incompatíveis.
+
+A transição deverá ser discreta, com duração aproximada de 200 a 350 milissegundos.
+
+O visitante não deverá sentir que o site está travando.
+
+---
+
+# PARTE 13 — DETALHAMENTO DE CADA MOVIMENTO
+
+Nenhuma animação deverá ser implementada sem definir os seguintes parâmetros:
+
+1. Elemento animado.
+2. Posição inicial.
+3. Posição final.
+4. Opacidade inicial.
+5. Opacidade final.
+6. Escala inicial.
+7. Escala final.
+8. Direção do movimento.
+9. Duração.
+10. Atraso.
+11. Curva de aceleração.
+12. Comportamento durante o hover.
+13. Comportamento durante o clique.
+14. Comportamento ao sair do hover.
+15. Comportamento em telas pequenas.
+
+Exemplo de especificação:
+
+ELEMENTO: cartão de serviço.
+
+POSIÇÃO INICIAL: 22 pixels abaixo da posição final.
+
+OPACIDADE INICIAL: 0.
+
+ESCALA INICIAL: 0,985.
+
+POSIÇÃO FINAL: posição original.
+
+OPACIDADE FINAL: 1.
+
+ESCALA FINAL: 1.
+
+DURAÇÃO: 650 milissegundos.
+
+ATRASO: variável conforme a posição do cartão.
+
+CURVA: cubic-bezier(0.22, 1, 0.36, 1).
+
+HOVER: elevação de 5 pixels e ampliação interna da imagem de 1,025.
+
+SAÍDA: retorno suave ao estado original.
+
+Esse nível de especificação deverá ser aplicado a todas as animações importantes do projeto.
+
+---
+
+# PARTE 14 — PRECISÃO DE DESIGN: OS DETALHES QUE NÃO PODEM SER IGNORADOS
+
+Revise cuidadosamente:
+
+- A distância entre o logotipo e os links.
+- A distância entre cada link.
+- A altura do cabeçalho.
+- O alinhamento vertical dos botões.
+- O espaço entre título e subtítulo.
+- A largura dos parágrafos.
+- O espaço entre os cartões.
+- O alinhamento das imagens.
+- O tamanho dos ícones.
+- A espessura das bordas.
+- A intensidade das sombras.
+- O raio dos cantos.
+- O espaçamento entre seções.
+- A posição dos elementos decorativos.
+- O contraste entre texto e fundo.
+- O comportamento das animações em telas menores.
+
+Não permita que uma vírgula, um título, um botão ou um ícone pareça deslocado em relação ao restante da composição.
+
+Os textos não deverão sofrer mudanças de linha inesperadas por causa de animações.
+
+Não anime propriedades que provoquem alterações bruscas de layout.
+
+Prefira transform e opacity sempre que possível.
+
+---
+
+# PARTE 15 — RESPONSIVIDADE DAS ANIMAÇÕES
+
+As animações deverão funcionar de maneira diferente conforme o dispositivo.
+
+DESKTOP:
+- Pode utilizar movimentos de imagem discretos.
+- Pode utilizar efeitos de hover.
+- Pode utilizar pequenas revelações.
+- Pode utilizar parallax leve.
+
+TABLET:
+- Reduza os movimentos decorativos.
+- Preserve as transições essenciais.
+- Não dependa de hover.
+
+CELULAR:
+- Priorize opacidade e deslocamentos pequenos.
+- Não utilize efeitos que consumam processamento desnecessário.
+- Não utilize parallax pesado.
+- Não dependa de hover para mostrar informações.
+- Garanta que o conteúdo apareça mesmo se uma animação falhar.
+
+Utilize prefers-reduced-motion.
+
+Quando o visitante solicitar redução de movimento no sistema, desative animações não essenciais.
+
+---
+
+# PARTE 16 — DESEMPENHO E QUALIDADE TÉCNICA
+
+A experiência precisa ser bonita e rápida.
+
+Não instale diversas bibliotecas de animação sem necessidade.
+
+Não carregue bibliotecas enormes para executar pequenos efeitos.
+
+Utilize IntersectionObserver para animações de entrada quando apropriado.
+
+Evite múltiplos listeners de scroll desnecessários.
+
+Evite animações contínuas em dezenas de elementos simultaneamente.
+
+Não permita que animações bloqueiem a interação.
+
+Não faça o site depender de JavaScript para exibir seu conteúdo principal.
+
+Se JavaScript falhar, o visitante deverá continuar conseguindo ler e navegar pelo site.
+
+---
+
+# PARTE 17 — CRITÉRIOS DE ACEITAÇÃO
+
+Antes de finalizar, faça uma revisão completa.
+
+Verifique:
+
+[ ] O cabeçalho possui entrada suave.
+
+[ ] O menu funciona no desktop e celular.
+
+[ ] O hero possui uma entrada cinematográfica.
+
+[ ] O título aparece corretamente.
+
+[ ] A imagem principal não está deformada.
+
+[ ] Os cartões possuem animações consistentes.
+
+[ ] Os botões possuem microinterações.
+
+[ ] A seção de diferenciais está organizada.
+
+[ ] A chamada para orçamento possui boa apresentação.
+
+[ ] A página de serviços possui transições consistentes.
+
+[ ] A página Quem Somos possui identidade própria.
+
+[ ] As estatísticas mantêm seus valores corretos.
+
+[ ] O WhatsApp funciona.
+
+[ ] Os efeitos não prejudicam a leitura.
+
+[ ] Não existem telas brancas durante a navegação.
+
+[ ] Não existem elementos piscando.
+
+[ ] Não existem animações travadas.
+
+[ ] A versão mobile está funcionando.
+
+[ ] A navegação permanece rápida.
+
+[ ] A acessibilidade foi preservada.
+
+---
+
+# RESULTADO FINAL ESPERADO
+
+Quero que a WB Segurança Eletrônica tenha uma experiência visual cuidadosamente construída.
+
+O visitante deverá perceber profissionalismo desde o primeiro segundo.
+
+As animações deverão parecer naturais, sofisticadas e intencionais.
+
+Cada seção deverá possuir uma identidade própria, mas todas deverão fazer parte da mesma linguagem visual.
+
+Não quero efeitos adicionados apenas para dizer que o site tem animações.
+
+Quero direção artística, consistência, precisão e qualidade de execução.
+
+**REGRA FINAL: NÃO CONSIDERE A TAREFA CONCLUÍDA APENAS PORQUE O CÓDIGO FOI ESCRITO. CONSIDERE-A CONCLUÍDA SOMENTE DEPOIS DE VISUALIZAR AS PÁGINAS, TESTAR AS ANIMAÇÕES E CORRIGIR OS PROBLEMAS VISUAIS ENCONTRADOS.**
+
+### 2\. Como eu imagino o resultado
+
+Estas são quatro referências de direção visual que combinam com o projeto:
+
+![Lastmile — Hero by Daniel Gago on Dribbble](https://images.openai.com/static-rsc-4/nMRPfXQlSU1vCJkiFmaIYiA8ryQUEY0-zWtt6a2v2tAYp6IJiPqnRTF-XHe3UEgAdsWhLDSMdBkyj5fP1OZ1JtXaFBs9Quhu-sWNeBUMFj-Kn0G4eI84K_GYufUYYKzMuJl-tj277brvVrLsCjgeCZNQlXxrX8dasgbuqFCmCnjUd6nlrqJO4HGkMbbyDut5?purpose=fullsize)
+
+Abertura
+
+Título cinematográfico, imagem revelada progressivamente e navegação elegante.
+
+![Aurastudio – Framerpanda](https://images.openai.com/static-rsc-4/zEcpqwDD7qeKrN0Z95dw1QWgy1G-z_BqdH3fBgoEDMN7ATS1aLTuEdAPldojrUJZyz9aZ68Kjh92SfgMpcuaKUEzUfYIe10tSCh2yeInxk4ZN1-04O9SPJLD7Wrp8EK1OT2I8rerenVTZLS5IDQiqY47qC4gsC1vVu3oCKXzbvcjiil-D5w_ohdU6JhiNwFR?purpose=fullsize)
+
+Serviços
+
+Cartões limpos, imagens bem enquadradas e microinterações.
+
+![We will bring you the online exposure you need to succeed - Website Template by Nicepage](https://images.openai.com/static-rsc-4/mDDwdITEzY7MfN1A0ZnRHPME2UaI92koGGiKh6zZWDEo8p1a8TAjer21fWgW85fYtMhFVU3ql6bvqAu2UHIcOii3gUa0oZxThz-k1Vqz6ldLjfBdVoAO1gxU8dDj79sGP3FxzU0FyfALw6AHg23B6LUdDkrghuFfONruAFi52HvSZ61gMwR_yBi3a6j81Ypw?purpose=fullsize)
+
+Quem somos
+
+Apresentação editorial, imagens e conteúdo institucional.
+
+![Metalshub – Headless Website & Branding | pechschwarz®](https://images.openai.com/static-rsc-4/hVPcWihIpXXWRdG_9jlGxomX5uaMO2eVb1ep34tjpLu7dRSvyrFqKeeXo6r24lXezbj0iDlMy4MhDKl17C1Jl1EgPHkm1-kL7QdZ9r4f5snlbPF4LDBo_jpDuMOojrzHGH-ziIVMJRvFr9hTdIVw_GtzvbJlerVId9_jy5KVPaAridydQpvDKTTc524OgslZ?purpose=fullsize)
+
+Encerramento
+
+Seção escura, iluminação sutil e chamada para orçamento.
+
+### 3\. Uma exigência que eu acrescentaria
+
+Eu faria a IA produzir uma pequena auditoria antes e depois da implementação:
+
+| Etapa           | O que deverá entregar              |
+| --------------- | ---------------------------------- |
+| Antes           | Lista dos defeitos visuais         |
+| Planejamento    | Descrição das animações            |
+| Desenvolvimento | Código implementado                |
+| Depois          | Comparação visual das páginas      |
+| Testes          | Problemas encontrados e corrigidos |
+
+Minha exigência principal: não aceite uma resposta dizendo que foram adicionadas 30 animações se a IA não consegue mostrar onde elas estão, como funcionam e se realmente foram testadas.
+
+Uma animação bonita não salva uma interface desorganizada. E uma interface bonita com animações mal executadas também não. As duas coisas precisam funcionar juntas. 🔒
