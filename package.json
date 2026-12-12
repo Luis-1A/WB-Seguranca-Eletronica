@@ -1,5 +1,5 @@
 {
-  "name": "WB_SEGURAN-A",
+    "name": "wb-seguranca-eletronica",
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
